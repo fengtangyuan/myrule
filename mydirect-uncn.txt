@@ -281,3 +281,4 @@ payload:
   - '+.tailscale.com'
   - '+.open-design.ai'
   - '+.commandcode.ai'
+  - '+.opencode.ai'
